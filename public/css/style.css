@@ -1,0 +1,336 @@
+:root {
+    color-scheme: light;
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #322d3a;
+    background: #f7f5fb;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-width: 320px;
+    min-height: 100vh;
+    margin: 0;
+    background: #f7f5fb;
+}
+
+a {
+    color: inherit;
+}
+
+.mobile-header {
+    display: none;
+}
+
+.app-shell {
+    display: flex;
+    min-height: 100vh;
+}
+
+.app-sidebar {
+    position: sticky;
+    top: 0;
+    display: flex;
+    flex: 0 0 260px;
+    flex-direction: column;
+    width: 260px;
+    height: 100vh;
+    padding: 1.5rem 1rem;
+    color: #fff;
+    background: #7c3aed;
+}
+
+.sidebar-heading {
+    display: none;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1.5rem;
+}
+
+.sidebar-title,
+.sidebar-brand {
+    margin: 0;
+    color: #fff;
+    font-size: 1.2rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.sidebar-brand {
+    display: block;
+    margin: 0.1rem 0 1.5rem;
+}
+
+.sidebar-close {
+    display: none;
+}
+
+.sidebar-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.sidebar-link {
+    padding: 0.7rem 0.85rem;
+    border-radius: 0.5rem;
+    color: #fff;
+    text-decoration: none;
+    transition: background-color 150ms ease;
+}
+
+.sidebar-link:hover {
+    background: rgb(255 255 255 / 13%);
+}
+
+.sidebar-link.is-active {
+    color: #6d28d9;
+    background: #fff;
+}
+
+.main-content {
+    width: 100%;
+    min-width: 0;
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 2rem clamp(1rem, 3vw, 2.5rem);
+}
+
+.page-title {
+    margin: 0 0 1.25rem;
+    color: #6d28d9;
+    font-size: 1.75rem;
+    font-weight: 700;
+}
+
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 2.5rem;
+    padding: 0.55rem 0.9rem;
+    border: 1px solid transparent;
+    border-radius: 0.5rem;
+    font: inherit;
+    font-size: 0.95rem;
+    line-height: 1.25;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 150ms ease, border-color 150ms ease;
+}
+
+.button-primary {
+    color: #fff;
+    background: #7c3aed;
+}
+
+.button-primary:hover {
+    background: #5b21b6;
+}
+
+.button-secondary {
+    color: #322d3a;
+    background: #eeeaf4;
+}
+
+.button-secondary:hover {
+    background: #ddd6e8;
+}
+
+.button-danger {
+    color: #fff;
+    background: #c83d49;
+}
+
+.button-danger:hover {
+    background: #a92c37;
+}
+
+.button-warning {
+    color: #392b08;
+    background: #f2c550;
+}
+
+.button-warning:hover {
+    background: #e6b83c;
+}
+
+.button-outline {
+    border-color: #7c3aed;
+    color: #6d28d9;
+    background: transparent;
+}
+
+.button-outline:hover {
+    background: #ede9fe;
+}
+
+.button-outline-secondary {
+    border-color: #b9b1c7;
+    color: #665d72;
+    background: transparent;
+}
+
+.button-outline-secondary:hover {
+    background: #eeeaf4;
+}
+
+.button-small {
+    min-height: 2rem;
+    padding: 0.35rem 0.65rem;
+    font-size: 0.85rem;
+}
+
+.alert {
+    position: relative;
+    margin-bottom: 1rem;
+    padding: 0.9rem 2.75rem 0.9rem 1rem;
+    border: 1px solid transparent;
+    border-radius: 0.6rem;
+}
+
+.alert-success {
+    border-color: #b7dfc7;
+    color: #155c35;
+    background: #e4f4e9;
+}
+
+.alert-error {
+    border-color: #efc1c4;
+    color: #84252d;
+    background: #fbe9ea;
+}
+
+.alert-close {
+    position: absolute;
+    top: 0.45rem;
+    right: 0.5rem;
+    width: 2rem;
+    height: 2rem;
+    border: 0;
+    border-radius: 0.35rem;
+    color: inherit;
+    background: transparent;
+    font: inherit;
+    font-size: 1.35rem;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.alert-close:hover {
+    background: rgb(0 0 0 / 7%);
+}
+
+.error-list {
+    margin: 0.5rem 0 0;
+    padding-left: 1.25rem;
+}
+
+.sidebar-backdrop[hidden] {
+    display: none;
+}
+
+@media (max-width: 991px) {
+    .mobile-header {
+        position: sticky;
+        z-index: 20;
+        top: 0;
+        display: flex;
+        min-height: 3.75rem;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0.5rem 1rem;
+        color: #fff;
+        background: #7c3aed;
+        box-shadow: 0 2px 8px rgb(0 0 0 / 15%);
+    }
+
+    .mobile-brand {
+        color: #fff;
+        font-size: 1.1rem;
+        font-weight: 700;
+        text-decoration: none;
+    }
+
+    .menu-toggle {
+        width: 2.75rem;
+        height: 2.5rem;
+        border: 1px solid rgb(255 255 255 / 45%);
+        border-radius: 0.4rem;
+        color: #fff;
+        background: transparent;
+        font: inherit;
+        font-size: 1.35rem;
+        cursor: pointer;
+    }
+
+    .app-sidebar {
+        position: fixed;
+        z-index: 40;
+        inset: 0 auto 0 0;
+        width: min(280px, 85vw);
+        height: 100dvh;
+        transform: translateX(-105%);
+        transition: transform 180ms ease;
+    }
+
+    .app-sidebar.is-open {
+        transform: translateX(0);
+    }
+
+    .sidebar-heading {
+        display: flex;
+        margin-bottom: 1rem;
+    }
+
+    .sidebar-brand {
+        display: none;
+    }
+
+    .sidebar-close {
+        display: inline-flex;
+        width: 2.25rem;
+        height: 2.25rem;
+        align-items: center;
+        justify-content: center;
+        border: 0;
+        border-radius: 0.35rem;
+        color: #fff;
+        background: transparent;
+        font: inherit;
+        font-size: 1.5rem;
+        cursor: pointer;
+    }
+
+    .sidebar-close:hover {
+        background: rgb(255 255 255 / 13%);
+    }
+
+    .sidebar-backdrop:not([hidden]) {
+        position: fixed;
+        z-index: 30;
+        inset: 0;
+        display: block;
+        border: 0;
+        background: rgb(14 26 19 / 45%);
+    }
+
+    .main-content {
+        padding-top: 1.5rem;
+    }
+}
+
+@media (max-width: 560px) {
+    .main-content {
+        padding: 1.25rem 1rem;
+    }
+
+    .page-title {
+        font-size: 1.5rem;
+    }
+
+}
