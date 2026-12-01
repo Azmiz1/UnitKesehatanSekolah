@@ -21,8 +21,8 @@
     <label class="field-label">Jenis Kelamin</label>
     <select name="jenis_kelamin" class="form-input" required>
         <option value="">-- Pilih --</option>
-        <option value="L" @selected(old('jenis_kelamin', $siswa->jenis_kelamin) === 'L')>Laki-laki</option>
-        <option value="P" @selected(old('jenis_kelamin', $siswa->jenis_kelamin) === 'P')>Perempuan</option>
+        <option value="Laki-laki" @selected(old('jenis_kelamin', $siswa->jenis_kelamin) === 'Laki-laki')>Laki-laki</option>
+        <option value="Perempuan" @selected(old('jenis_kelamin', $siswa->jenis_kelamin) === 'Perempuan')>Perempuan</option>
     </select>
 
     <label class="field-label">Nomor HP</label>
